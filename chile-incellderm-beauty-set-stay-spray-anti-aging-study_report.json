@@ -859,5 +859,9 @@
       ],
       "conclusion": "Le spray INCELLDERM Beauty Set & Stay démontre un fort potentiel en tant qu'alternative douce et hydratante au rétinol sur le marché chilien, en particulier pour les types de peau sensibles et matures. Avec une moyenne composite de 3.72 et une approbation élevée pour sa formulation sans alcool (91.5 %), il répond aux points de douleur critiques des consommateurs liés à l'irritation et à la déshydratation. Cependant, le NPS négatif (-8.0) et la faible confiance envers les affirmations de brevets spécifiques (21.5 %) soulignent un besoin critique d'améliorer le marketing éducatif et les preuves cliniques robustes. En se concentrant sur l'avantage 'INCI Naturel' et en abordant la sensibilité au prix par des messages basés sur la valeur, RIMAN peut convertir efficacement les utilisateurs passifs en défenseurs, consolidant ainsi sa position dans le segment concurrentiel des soins de la peau coréens en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
